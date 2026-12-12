@@ -14,7 +14,7 @@ BSc @ Acıbadem University, Istanbul &nbsp;·&nbsp; Operations @ [Vivax Technolo
 
 | Lab | Institution | Role |
 |-----|-------------|------|
-| [Muftuoglu Lab]| Acıbadem University |Research intern (2026) — Molecular biology & genetics and Bioinformatics  |
+| Muftuoglu Lab | Acıbadem University |Research intern (2026) — Molecular biology & genetics and Bioinformatics  |
 | [Ekiz Lab](https://www.atakanekiz.com/lab.html) | İzmir Institute of Technology | Research intern (2026) — tumor immunology |
 | [Adebali Lab](https://adebalilab.org/) | Sabancı University | Research intern (2026) — computational biology & DNA repair |
 | [Sezerman Lab](http://www.sezermanlab.org/) | Acıbadem University |Research intern (2025) — Bioinformatics training |
