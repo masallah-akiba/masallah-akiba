@@ -20,7 +20,7 @@ I study **Molecular Biology and Genetics** at Acıbadem University in Istanbul, 
 ## 🧠 Interests
 
 <p align="center">
-<img src="assets/card-immunology.svg" width="49%" alt="Immunology: a gate drawn around a cell population">
+<img src="assets/card-bioinfo.svg" width="49%" alt="Bioinformatics: sequencing reads line up and a variant lights up">
 <img src="assets/card-repair.svg" width="49%" alt="DNA repair: an enzyme fixing a gap in the helix">
 </p>
 <p align="center">
