@@ -15,7 +15,7 @@ Every letter of my first name stands for an amino acid, so a ribosome can spell 
 
 ## 🧬 About me
 
-I study **Molecular Biology and Genetics** at Acıbadem University in Istanbul, and I'm **Operations Lead** at [Vivax Technology Corporation](https://getvivax.com/), where we build Clinical World Models for healthcare.
+I study **Molecular Biology and Genetics** at Acıbadem University in Istanbul, and I'm **Operations Lead** at [Vivax](https://getvivax.com/), where we build Clinical World Models for healthcare.
 
 ## 🧠 Interests
 
@@ -28,7 +28,6 @@ I study **Molecular Biology and Genetics** at Acıbadem University in Istanbul, 
 <img src="assets/card-clinicalai.svg" width="49%" alt="Clinical AI: a patient timeline branching into possible futures">
 </p>
 
-Also: genomics · single-cell transcriptomics · genetics
 
 ## 🔬 Research
 
@@ -54,11 +53,14 @@ Also: genomics · single-cell transcriptomics · genetics
 
 **Learning now:** pandas · biopython · scanpy · DESeq2
 
-## 🌱 Outside the lab
+## 🌱 Beyond the lab
 
-- 🌍 Climate ambassador with **İklim Elçileri**, in the group on resilient health systems
-- 🎓 Student leadership with the **AcuGen** club
-- 📜 Curious about **ebced** and **ilm-i hurûf**, the Ottoman traditions where every letter carries a number
+- 🌍 Climate advocacy & sustainability
+- 🚀 Science & entrepreneurship
+- 🏛️ History & cultural heritage
+- 📷 Nature photography
+- 🌐 Global collaboration & networking
+- 📚 Interdisciplinary curiosity
 
 ## 🐍 Contributions
 
